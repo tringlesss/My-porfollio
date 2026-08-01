@@ -1,0 +1,212 @@
+body{
+ background-color:  #000000;
+ font-family: Arial ;
+}
+main {
+  background-color:  #000000;
+  width: 800px;
+  margin: auto;
+}
+
+section {
+background-color:rgba(27, 27, 27, 0.2);
+ backdrop-filter: blur(4px);
+  padding: 10px;
+  margin: 20px;
+  border-radius: 20px;
+  color: #00aaff    ;
+  box-shadow: 0 0 10px #0099FF;
+  
+}
+ul{
+    list-style: none;
+    box-shadow: 0 0 10px rgb(27, 70, 243);
+    border-radius: 20px;
+    
+}
+li{
+    display: inline-block;
+    margin: 15px;
+    padding: 10px;
+}
+
+nav{
+backdrop-filter: blur(4px);
+   background-color:rgba(27, 27, 27, 0.2);
+    color: #0099FF;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+   align-items: center;
+    
+}
+
+header{
+    text-align: left;
+    padding: 20px;
+    width: 800px;
+    margin: auto;
+}
+header p{
+    color: #0099FF;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+h1{
+    color: #0099FF;
+    
+    
+}
+li:hover{
+    background-color: rgb(96, 96, 132);
+    border-radius: 30px;
+}
+.Project-card:hover{
+   
+    border: 2px solid rgb(138, 176, 251);
+    padding: 20px;
+    border-radius:  10px;
+    transform: scale(1.02);
+    transition: 0.3s;
+    width: 200px;
+    transform: translateY(-5px);
+}
+
+.About:hover{
+   
+     border: 2px solid rgb(138, 176, 251);
+    padding: 20px;
+    border-radius:  10px;
+    transform: scale(1.00);
+    transition: 0.3s;
+}
+.Contacts:hover{
+    
+    border: 2px solid rgb(138, 176, 251);
+    padding: 20px;
+    border-radius:  10px;
+    transform: scale(1.00);
+    transition: 0.3s;
+    
+}
+
+.Projects{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.Projects-button{
+    display: inline-block;
+    padding: 10px 20px;
+     background-color: blue;
+  transition: 0.3s;
+}
+.Project-button:hover {
+  background-color: #00aaff;
+  transform: translateY(-3);
+}
+
+.Socials-button{
+    display: inline;
+    padding: 10px 20px;
+    
+}
+
+.Socials-button:hover{
+     border: 2px solid rgb(138, 176, 251);
+    padding: 8px;
+    border-radius:  10px;
+    transform: scale(1.00);
+    transition: 0.3s;
+    width: 80px;
+    transform: translateY(-2px);
+    background-color: #00aaff;
+  transform: translateY(-3); 
+}
+
+
+@keyframes fadeIn{
+    0%{
+        opacity: 0;
+        transform: translate(-30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translate(0);
+    }
+}
+
+.nav{
+    animation: fadeIn 2s ease 0s 1;
+}
+
+#particles-js{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+@keyframes fallDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+header h1 {
+    animation: fallDown 1.2s ease;
+}
+header h1 {
+    color: #00aaff;
+    text-shadow: 0 0 10px #00aaff;
+}
+header p {
+    animation: fadeIn 1s ease 0.4s both;
+}
+
+@keyframes riseUp {
+    0% {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section:nth-child(1) {
+    animation: riseUp 1s ease 1s both;
+}
+
+section:nth-child(2) {
+    animation: riseUp 1s ease 1.3s both;
+}
+
+section:nth-child(3) {
+    animation: riseUp 1s ease 1.6s both;
+}
+
+section:nth-child(4) {
+    animation: riseUp 1s ease 1.9s both;
+}
